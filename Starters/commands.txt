@@ -1,0 +1,23 @@
+A. Sequential Workflow
+
+1. BMI workflow install in terminal directly
+
+python -m venv myenv
+myenv\Scripts\activate
+pip install langgraph
+pip install langchain 
+pip install dotenv
+
+2. LLM workflow
+
+Groq key is free :  console.groq.com -->no credit card needed, generous free tier
+
+pip install langchain-groq
+
+3. Prompt Chaining
+
+B. Parallel Workflow
+
+C. Conditional workflow
+
+Quadratic equation

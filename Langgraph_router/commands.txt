@@ -1,0 +1,18 @@
+
+
+python -m venv myenv
+myenv\Scripts\activate
+pip install langgraph
+pip install langchain 
+pip install dotenv
+
+pip install langchain-groq
+
+pip install streamlit
+
+run streamlit frontend file by --> streamlit run streamlit_frontend.py
+
+
+workflow = graph.compile()
+from IPython.display import Image
+Image(workflow.get_graph().draw_mermaid_png()) #it will work in ipynb only

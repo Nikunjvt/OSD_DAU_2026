@@ -1,0 +1,13 @@
+
+
+python -m venv myenv
+myenv\Scripts\activate
+pip install langgraph
+pip install langchain 
+pip install dotenv
+
+pip install langchain-groq
+
+pip install streamlit
+
+run streamlit frontend file by --> streamlit run streamlit_frontend.py

@@ -1,0 +1,11 @@
+langchain-community
+langchain_google_genai
+langchain 
+langgraph
+duckduckgo_search
+langchain-core
+python-dotenv
+langgraph-checkpoint-sqlite
+ddgs
+streamlit
+langchain_google_genai
