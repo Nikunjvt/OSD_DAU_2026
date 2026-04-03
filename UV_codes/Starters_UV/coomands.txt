@@ -1,0 +1,31 @@
+for uv installation (windows)
+
+Step 1: Open PowerShell as Administrator
+
+Press Windows key
+Type PowerShell
+Right click → "Run as Administrator"
+
+Step 2: Run Official Installer
+powershell -ExecutionPolicy ByPass -c "irm https://astral.sh/uv/install.ps1 | iex"
+
+Step 3: Close PowerShell completely
+uv --version
+
+Step 4: create project and necessary steps inside uv folder
+
+uv init Starters_UV (name of project is starter, you can give your own) (in vs code)
+cd Starters_UV
+uv venv
+uv add -r requirements.txt or ex:  uv add langchain langchain-groq python-dotenv 
+
+Step 5: for Jupyter notebook
+
+uv add jupyter ipykernel
+uv run jupyter notebook ---> this will open Jupyter notebook in localhost now directly copy files into this folder from pip folder called as Starter
+
+Step 5: for running .py files
+
+uv run filename.py 
+
+
