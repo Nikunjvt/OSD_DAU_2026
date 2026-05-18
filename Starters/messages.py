@@ -6,6 +6,8 @@ load_dotenv()
 
 model = ChatGroq(model="llama-3.3-70b-versatile")
 
+#for doing multi turn conversation use  list of messages, these are static message types
+
 messages=[
     SystemMessage(content='You are a helpful assistant'),
     HumanMessage(content='Tell me about LangChain')
