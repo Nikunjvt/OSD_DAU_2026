@@ -34,4 +34,4 @@ S-Pen support is unique and useful
 Review by Nikunj Tahilramani
 """)
 
-print(result['sentiment'])
+print(result['name'])

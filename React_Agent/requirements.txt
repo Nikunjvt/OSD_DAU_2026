@@ -20,3 +20,6 @@ chromadb
 langchain-chroma
 yfinance
 duckduckgo_search
+ddgs
+langchain_huggingface
+langchain_community
